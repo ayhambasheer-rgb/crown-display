@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Uacute" format="2">
+  <advance width="731"/>
+  <unicode hex="00DA"/>
+  <outline>
+    <contour>
+      <point x="366" y="-10" type="curve" smooth="yes"/>
+      <point x="172" y="-10"/>
+      <point x="89" y="99"/>
+      <point x="89" y="261" type="curve" smooth="yes"/>
+      <point x="89" y="590" type="line" smooth="yes"/>
+      <point x="89" y="660"/>
+      <point x="85" y="693"/>
+      <point x="79" y="710" type="curve"/>
+      <point x="155" y="710" type="line"/>
+      <point x="155" y="270" type="line" smooth="yes"/>
+      <point x="155" y="132"/>
+      <point x="211" y="49"/>
+      <point x="365" y="49" type="curve" smooth="yes"/>
+      <point x="520" y="49"/>
+      <point x="575" y="131"/>
+      <point x="575" y="271" type="curve" smooth="yes"/>
+      <point x="575" y="710" type="line"/>
+      <point x="641" y="710" type="line"/>
+      <point x="641" y="261" type="line" smooth="yes"/>
+      <point x="641" y="99"/>
+      <point x="557" y="-10"/>
+    </contour>
+    <contour>
+      <point x="300" y="790" type="line"/>
+      <point x="439" y="969" type="line"/>
+      <point x="511" y="970" type="line"/>
+      <point x="353" y="791" type="line"/>
+    </contour>
+  </outline>
+</glyph>

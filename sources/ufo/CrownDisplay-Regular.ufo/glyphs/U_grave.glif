@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ugrave" format="2">
+  <advance width="732"/>
+  <unicode hex="00D9"/>
+  <outline>
+    <contour>
+      <point x="367" y="-11" type="curve" smooth="yes"/>
+      <point x="165" y="-11"/>
+      <point x="81" y="98"/>
+      <point x="81" y="265" type="curve" smooth="yes"/>
+      <point x="81" y="580" type="line" smooth="yes"/>
+      <point x="81" y="655"/>
+      <point x="76" y="692"/>
+      <point x="69" y="710" type="curve"/>
+      <point x="181" y="710" type="line"/>
+      <point x="181" y="274" type="line" smooth="yes"/>
+      <point x="181" y="148"/>
+      <point x="232" y="73"/>
+      <point x="367" y="73" type="curve" smooth="yes"/>
+      <point x="503" y="73"/>
+      <point x="551" y="147"/>
+      <point x="551" y="275" type="curve" smooth="yes"/>
+      <point x="551" y="710" type="line"/>
+      <point x="651" y="710" type="line"/>
+      <point x="651" y="265" type="line" smooth="yes"/>
+      <point x="651" y="98"/>
+      <point x="564" y="-11"/>
+    </contour>
+    <contour>
+      <point x="372" y="785" type="line"/>
+      <point x="210" y="967" type="line"/>
+      <point x="309" y="969" type="line"/>
+      <point x="444" y="787" type="line"/>
+    </contour>
+  </outline>
+</glyph>

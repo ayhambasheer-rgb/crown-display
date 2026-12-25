@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="greater" format="2">
+  <advance width="565"/>
+  <unicode hex="003E"/>
+  <outline>
+    <contour>
+      <point x="65" y="79" type="line"/>
+      <point x="65" y="139" type="line"/>
+      <point x="417" y="293" type="line"/>
+      <point x="417" y="300" type="line"/>
+      <point x="65" y="454" type="line"/>
+      <point x="65" y="514" type="line"/>
+      <point x="499" y="325" type="line"/>
+      <point x="499" y="268" type="line"/>
+    </contour>
+  </outline>
+</glyph>

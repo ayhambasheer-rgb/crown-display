@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotlessi" format="2">
+  <advance width="251"/>
+  <unicode hex="0131"/>
+  <outline>
+    <contour>
+      <point x="95" y="0" type="line"/>
+      <point x="95" y="375" type="line" smooth="yes"/>
+      <point x="95" y="445"/>
+      <point x="91" y="478"/>
+      <point x="85" y="495" type="curve"/>
+      <point x="156" y="498" type="line"/>
+      <point x="156" y="120" type="line" smooth="yes"/>
+      <point x="156" y="50"/>
+      <point x="160" y="17"/>
+      <point x="167" y="0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>
